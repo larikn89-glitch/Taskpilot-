@@ -1,0 +1,7 @@
+{
+  "name": "TaskPilot",
+  "description": "Autonomous AI agent that completes your tasks, remembers notes, and automatically runs voice or text commands.",
+e  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+yum

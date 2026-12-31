@@ -1,0 +1,74 @@
+<resources>
+    <string name="app_name">TaskPilot</string>
+    <string name="tagline">Autonomous AI Task &amp; Action Agent</string>
+
+    <!-- Navigation -->
+    <string name="nav_agent">Agent</string>
+    <string name="nav_tasks">Tasks</string>
+    <string name="nav_routines">Routines</string>
+
+    <!-- Firebase Notice -->
+    <string name="firebase_notice_title">AI features require Firebase</string>
+    <string name="firebase_notice_body">Gemini AI is currently running in sample response mode. Local tasks, notes, alarms, timers &amp; intents still execute automatically.</string>
+
+    <!-- Agent Screen -->
+    <string name="agent_status_ready">READY</string>
+    <string name="agent_status_running">EXECUTING</string>
+    <string name="agent_status_listening">LISTENING</string>
+    <string name="agent_auto_mode">Auto</string>
+    <string name="agent_auto_on">Commands execute automatically</string>
+    <string name="agent_auto_off">Ask permission before running</string>
+    <string name="agent_input_hint">Bolein ya likhein (English / Roman Urdu)…</string>
+    <string name="agent_send">Run command</string>
+    <string name="agent_voice">Speak command</string>
+    <string name="agent_clear_chat">Clear history</string>
+    <string name="agent_settings">Agent settings</string>
+    <string name="agent_speak_reply">Read reply aloud</string>
+    <string name="agent_stop_speaking">Stop speaking</string>
+    <string name="agent_execute_action">Haan, Kar Do</string>
+    <string name="agent_cancel_action">Nahi</string>
+    <string name="agent_empty_title">What should I automate?</string>
+    <string name="agent_empty_subtitle">Give a task, set an alarm or timer, save a note, or launch apps automatically.</string>
+    <string name="sample_ai_badge">Sample AI Response</string>
+
+    <!-- Tasks Screen -->
+    <string name="tasks_title">Mission Queue</string>
+    <string name="tasks_add">Add task</string>
+    <string name="tasks_filter_all">All</string>
+    <string name="tasks_filter_pending">Active</string>
+    <string name="tasks_filter_done">Completed</string>
+    <string name="tasks_empty_title">All clear</string>
+    <string name="tasks_empty_subtitle">Ask TaskPilot to add tasks or tap + to create one manually.</string>
+    <string name="tasks_mark_done">Mark task complete</string>
+    <string name="tasks_mark_active">Mark task active</string>
+    <string name="tasks_delete">Delete task</string>
+    <string name="tasks_run_with_agent">Auto-run</string>
+
+    <!-- Routines & Notes Screen -->
+    <string name="routines_title">Routines &amp; Memory</string>
+    <string name="routines_section">One-Tap Auto Routines</string>
+    <string name="routines_add">New routine</string>
+    <string name="routines_run">Execute</string>
+    <string name="notes_section">Saved Memory &amp; Notes</string>
+    <string name="notes_add">Add note</string>
+    <string name="notes_empty">Save quick facts or memos so TaskPilot can recall them anytime.</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_cancel">Cancel</string>
+    <string name="dialog_save">Save</string>
+    <string name="dialog_title_label">Title</string>
+    <string name="dialog_details_label">Details (optional)</string>
+    <string name="dialog_category_label">Category</string>
+    <string name="dialog_priority_label">Priority</string>
+    <string name="dialog_command_label">Commands (one per line)</string>
+    <string name="dialog_settings_title">Agent Preferences</string>
+    <string name="dialog_voice_reply">Speak responses aloud (TTS)</string>
+    <string name="dialog_auto_execute">Auto-execute safe actions</string>
+    <string name="dialog_close">Done</string>
+
+    <!-- Accessibility & Permissions -->
+    <string name="cd_agent_orb">TaskPilot AI assistant emblem</string>
+    <string name="cd_automation_banner">Automated workflows illustration</string>
+    <string name="mic_permission_denied">Microphone permission is needed for voice commands.</string>
+    <string name="speech_not_available">Voice recognition is not available on this device.</string>
+</resources>
